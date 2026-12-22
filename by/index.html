@@ -97,7 +97,7 @@ const intl = p => '972' + digits(p).replace(/^0/, '');
 function hit(type, id) {
   try {
     const u = SCRIPT_URL + '?t=' + encodeURIComponent(type) + '&b=' + encodeURIComponent(id || '') + '&src=' + encodeURIComponent(SRC);
-    if (navigator.sendBeacon) navigator.sendBeacon(u); else fetch(u, { mode: 'no-cors', keepalive: true });
+    fetch(u, { mode: 'no-cors', keepalive: true }).catch(() => {});
   } catch (e) {}
 }
 
