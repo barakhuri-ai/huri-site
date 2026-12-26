@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-26",
   "businesses": [
-    {
-      "id": "yohanan",
-      "name": "הצ'ולנט של יוחנן",
-      "category": "אוכל",
-      "tagline": "צ'ולנט, קוגל, ג'חנון ובירות, באווירה טובה",
-      "perk": "מנת צ'ולנט פרווה ב־5 ₪ בלבד",
-      "details": "כל חמישי מ־18:00 עד 2:00 · מלכי ישראל 94, נתיבות",
-      "phone": "050-5552500",
-      "whatsapp": false,
-      "waze": "מלכי ישראל 94 נתיבות",
-      "logo": "img/yohanan.png"
-    },
     {
       "id": "dj-brachya",
       "name": "DJ ברכיה כהן",
@@ -22,6 +10,25 @@
       "phone": "053-5438537",
       "whatsapp": true,
       "logo": "img/dj-brachya.jpg"
+    },
+    {
+      "id": "sofer",
+      "name": "עמוס סופר",
+      "category": "משכנתאות ופיננסים",
+      "tagline": "ייעוץ משכנתאות · מימון עסקי · פתרונות אשראי",
+      "details": "שד׳ ירושלים 45, נתיבות",
+      "phone": "052-6811589",
+      "whatsapp": true,
+      "logo": "img/sofer.jpg"
+    },
+    {
+      "id": "mikdash",
+      "name": "חנות המקדש",
+      "category": "משחקים ומתנות",
+      "tagline": "דגמי לגו של בית המקדש, משלוח חינם עד הבית",
+      "phone": "053-2405276",
+      "whatsapp": true,
+      "logo": "img/mikdash.jpg"
     },
     {
       "id": "dimri",
@@ -36,13 +43,35 @@
       "logo": "img/dimri.jpg"
     },
     {
-      "id": "bars",
-      "name": "BAR'S",
-      "category": "תכשיטים",
-      "tagline": "תכשיטי יהלומים ברמה הגבוהה ביותר",
-      "phone": "055-560-3038",
+      "id": "yohanan",
+      "name": "הצ'ולנט של יוחנן",
+      "category": "אוכל",
+      "tagline": "צ'ולנט, קוגל, ג'חנון ובירות, באווירה טובה",
+      "perk": "מנת צ'ולנט פרווה ב־5 ₪ בלבד",
+      "details": "כל חמישי מ־18:00 עד 2:00 · מלכי ישראל 94, נתיבות",
+      "phone": "050-5552500",
+      "whatsapp": false,
+      "waze": "מלכי ישראל 94 נתיבות",
+      "logo": "img/yohanan.png"
+    },
+    {
+      "id": "huri",
+      "name": "Huri Networks",
+      "category": "תקשורת ומחשוב",
+      "tagline": "מצלמות אבטחה · רשתות Wi-Fi · תשתיות וסיבים · פתרונות AI",
+      "phone": "054-219-3565",
       "whatsapp": true,
-      "logo": "img/bars.jpg"
+      "logo": "img/huri.jpg"
+    },
+    {
+      "id": "karov",
+      "name": "קרוב לבית",
+      "category": "כלי בית וחומרי בניין",
+      "tagline": "כל מה שצריך לבית: צבע, כלי עבודה, מוצרי חשמל וכלי בית",
+      "details": "שכונת מערב, רפיח ים 9, נתיבות",
+      "phone": "050-222-2238",
+      "whatsapp": true,
+      "logo": "img/karov.jpg"
     }
   ]
 }
