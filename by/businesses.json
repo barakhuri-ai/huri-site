@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "businesses": [
     {
       "id": "dj-brachya",
@@ -16,10 +16,11 @@
       "name": "עמוס סופר",
       "category": "משכנתאות ופיננסים",
       "tagline": "ייעוץ משכנתאות · מימון עסקי · פתרונות אשראי",
-      "details": "שד׳ ירושלים 45, נתיבות",
+      "details": "שד׳ ירושלים 47, נתיבות",
       "phone": "052-6811589",
       "whatsapp": true,
-      "logo": "img/sofer.jpg"
+      "logo": "img/sofer.jpg",
+      "waze": "שדרות ירושלים 47 נתיבות"
     },
     {
       "id": "mikdash",
@@ -71,7 +72,8 @@
       "details": "שכונת מערב, רפיח ים 9, נתיבות",
       "phone": "050-222-2238",
       "whatsapp": true,
-      "logo": "img/karov.jpg"
+      "logo": "img/karov.jpg",
+      "waze": "רפיח ים 9 נתיבות"
     }
   ]
 }
