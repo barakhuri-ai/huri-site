@@ -81,6 +81,15 @@
       "whatsapp": true,
       "logo": "img/karov.jpg",
       "waze": "רפיח ים 9 נתיבות"
+    },
+    {
+      "id": "gemarale",
+      "name": "גמראל׳ה",
+      "category": "חינוך",
+      "tagline": "חוג גמרא כייפי לילדים, בהדרכת הרב גיל מנור",
+      "phone": "050-6515689",
+      "whatsapp": true,
+      "logo": "img/gemarale.jpg"
     }
   ]
 }
