@@ -43,6 +43,15 @@
       "logo": "img/dimri.jpg"
     },
     {
+      "id": "yh-dimri",
+      "name": "י.ח דמרי · נופי יורם",
+      "category": "נדל״ן",
+      "tagline": "דירות 3 חדרים בנתיבות, החל מ־1,340,000 ₪",
+      "phone": "*2475",
+      "whatsapp": false,
+      "logo": "img/yh-dimri.jpg"
+    },
+    {
       "id": "yohanan",
       "name": "הצ'ולנט של יוחנן",
       "category": "אוכל",
